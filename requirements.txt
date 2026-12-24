@@ -1,0 +1,1 @@
+triton-windows; platform_system == "Windows"
